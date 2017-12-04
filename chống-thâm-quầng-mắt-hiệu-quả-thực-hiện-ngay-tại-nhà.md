@@ -18,7 +18,7 @@ Bởi lẽ serum chống thâm quầng mắt từ thiên nhiên sẽ cung cấp 
 
 **Dầu thầu dầu massage thư giãn vùng mắt**
 
-Dầu của hạt thầu dầu (hay còn có tên gọi khác là dầu hải ly) là một loại thảo dược rất tốt đối với cơ thể. Một số công dụng nổi bật của dầu thầu dầu như trị chấy rận, làm mềm da, mượt tóc, giảm đau ngực, đau xoắn bụng… và đặc biệt là trị thâm quầng mắt rất hiệu quả.
+Dầu của hạt thầu dầu (hay còn có tên gọi khác là dầu hải ly) là một loại thảo dược rất tốt đối với cơ thể. Một số công dụng nổi bật của dầu thầu dầu như trị chấy rận, làm mềm da, mượt tóc, giảm đau ngực, đau xoắn bụng… và đặc biệt là [cách trị thâm quầng mắt](https://github.com/nguoivinhlong/cach-tri-tham-quang-mat/wiki) rất hiệu quả.
 ![Massa thư giản chống thâm mắt](https://khambenhphukhoaodau.files.wordpress.com/2017/12/thau-dau-chong-tham-quang-mat.png)
 Dùng dầu thầu dầu massage nhẹ nhàng quanh vùng da xung quanh mắt. Massage theo vòng tròn nhé, bởi vì các cơ quanh mắt cũng được sắp xếp theo vòng tròn mà. Sau khi masage hãy từ từ thư giãn và đi vào giấc ngủ 1 cách thoải mái để giảm tối đa stress ( một nguyên nhân gây thâm quầng mắt).
 
@@ -36,4 +36,4 @@ Ngủ sớm và ngủ đủ giấc mỗi ngày gần như là người bạn đ�
 ![Ngủ đủ giấc chống thâm mắt](https://khambenhphukhoaodau.files.wordpress.com/2017/12/ngu-som-va-du-giac.jpg)
 Ngủ sớm và thức dậy sớm không những là phương pháp giúp bạn ngăn ngừa, phòng chống các vết thâm quầng mắt đáng kể mà nó còn giúp cơ thể của bạn khỏe mạnh hơn, năng động hơn để đón chào ngày mới thật an lành, vui vẻ nữa đó!
 
-Trên đây là một vài bí quyết chống thâm mắt hiệu quả nhất mà bạn có thể thực hiện ngay tại nhà để sở hữu đôi măt đẹp không quầng thâm. Hãy nhanh chóng áp dụng và chia sẽ cách phòng chống thâm quầng mắt hiệu quả này đến bạn bè nhé!
+Trên đây là một vài bí quyết chống thâm mắt hiệu quả nhất mà bạn có thể thực hiện ngay tại nhà để sở hữu đôi măt đẹp không quầng thâm. Hãy nhanh chóng áp dụng và chia sẽ [cách chống thâm quầng mắt](https://github.com/nguoivinhlong/cach-tri-tham-quang-mat/wiki/chống-thâm-quầng-mắt-hiệu-quả-thực-hiện-ngay-tại-nhà) hiệu quả này đến bạn bè nhé!
