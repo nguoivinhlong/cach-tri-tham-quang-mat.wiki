@@ -1,1 +1,2 @@
-Welcome to the cach-tri-tham-quang-mat wiki!
+![](https://khambenhphukhoaodau.files.wordpress.com/2017/12/untitled-1.png)
+![](https://khambenhphukhoaodau.files.wordpress.com/2017/12/dieu-tri-tham-quang-mat-2.png)
