@@ -38,4 +38,4 @@ Ngủ sớm và thức dậy sớm không những là phương pháp giúp bạn
 
 Trên đây là một vài bí quyết chống thâm mắt hiệu quả nhất mà bạn có thể thực hiện ngay tại nhà để sở hữu đôi măt đẹp không quầng thâm. Hãy nhanh chóng áp dụng và chia sẽ [cách chống thâm quầng mắt](https://github.com/nguoivinhlong/cach-tri-tham-quang-mat/wiki/chống-thâm-quầng-mắt-hiệu-quả-thực-hiện-ngay-tại-nhà) hiệu quả này đến bạn bè nhé!
 
-_Xem nhiều hơn tại: [trị thâm quầng mắt](https://github.com/nguoivinhlong/cach-tri-tham-quang-mat/wiki/Trị-thâm-quầng-mắt)_
+_[Trang chủ](https://github.com/nguoivinhlong/cach-tri-tham-quang-mat/wiki)_
