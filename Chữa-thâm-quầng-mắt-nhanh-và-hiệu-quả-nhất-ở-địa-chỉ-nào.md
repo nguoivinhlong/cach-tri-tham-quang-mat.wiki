@@ -2,6 +2,7 @@ Mắt thâm quầng gây mất thâm mỹ và kém sắc cho gương mặt các 
 
 **3 nhóm cách trị thâm mắt thường thấy**
 Chữa trị thâm quầng mắt thì có rất nhiều cách để áp dụng, tuy nhiên chúng tôi xin tập hợp thành 3 nhóm chính, bao gồm: chữa thâm quầng mắt bằng kem đặc trị, chữa thâm quầng mắt bằng các dược liệu từ thiên nhiên và chữa thâm quầng mắt bằng công nghệ laser. Nói về cách chữa thâm quầng mắt nhanh nhất bằng kem đặc trị và dược liệu thiên nhiên có một điểm chung là các bạn phải sử dụng liên tục, đều đặn mất một khoảng thời gian ít nhất là một tháng để chờ kết quả. Xem thêm [https://www.linkedin.com/pulse/chua-tham-quang-mat-di-truyen-o-dau-hieu-qua-ngoc-dung-beauty/](chữa thâm quầng mắt di truyền) ở đâu hiệu quả
+
 ![](https://cdn-images-1.medium.com/max/800/1*7qCidCdjLxmPqwYBibJAiQ.jpeg)
 Điểm khác nhau của 2 nhóm trị thâm quầng này là sản phẩm sử dụng. Đối với cách chữa thâm từ loại kem đặc trị thì cũng sử dụng các nguyên liệu có từ thiên nhiên bào chế thành các loại kem giúp trị mắt thâm quầng được bán sẵn trên thị trường. Còn đối với cách chữa thâm bằng nguyên liệu tự nhiên thì các bạn phải mất công sức để tạo ra hỗn hợp trị thâm mắt. Không giống như 2 nhóm trị thâm này, nhóm trị thâm thứ 3 được xem là cách chữa thâm quầng mắt nhanh chóng và hiệu quả nhất. Để hiểu hơn về cách chữa thâm này, chúng tôi mời các bạn tham khảo những thông tin bên dưới.
 
