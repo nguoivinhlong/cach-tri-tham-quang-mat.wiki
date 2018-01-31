@@ -1,0 +1,20 @@
+Dưa leo không chỉ là một trong những món ăn kèm hàng ngày được rất nhiều người ưa chuộng mà còn là nguyên liệu tự nhiên dưỡng da an toàn và rẻ tiền. Nhiều người băn khoăn rằng, liệu trị quầng thâm mắt bằng dưa leo có hiệu quả không. Nếu như bạn cũng đang lo lắng vấn đề đó, hãy thử ngay những công thức dưỡng da mắt với dưa leo dưới đây và tự tìm cho mình câu trả lời nhé.
+
+==> Gợi ý: [trị thâm quầng mắt di truyền](https://www.linkedin.com/pulse/chua-tham-quang-mat-di-truyen-o-dau-hieu-qua-ngoc-dung-beauty/)
+
+**Trị quầng thâm mắt bằng dưa leo cắt lát**
+Không cần cầu kì nguyên liệu, cũng chẳng mất quá nhiều thời gian chuẩn bị, chỉ riêng dưa leo cắt lát cũng trở thành nguyên liệu dưỡng da tuyệt vời rồi. Dưa leo có thành phần chính là nước và chứa rất nhiều dưỡng chất và đặc biệt dồi dào vitamin bao gồm vitamin A, C, E đều cần thiết cho da. Bạn chỉ việc cắt lắt mỏng dưa leo, sau đó đắp lên vùng da quanh mắt khi đã rửa mặt sạch sẽ và gỡ bỏ sau 20 phút là được. Tất nhiên phải gọt bỏ vỏ dưa leo nhé, bởi vỏ dưa leo dù đã rửa sạch vẫn dễ chứa chất bẩn hay các chất độc hại bên ngoài. Để tăng cảm giác sảng khoái cũng như tăng hiệu quả, bạn thử cắt lát mỏng dưa leo sau đó để trong ngăn đá tủ lạnh 10 phút trước khi sử dụng. Đảm bảo sự dễ chịu và thoải mái từ mặt nạ dưa leo lan tỏa sẽ làm tan biến đi bao mệt mỏi, căng thẳng. Dùng trực tiếp 2 miếng dưa leo ướp lạnh để mát xa vòng quanh mắt sẽ càng tốt hơn. Nhờ đó, dưỡng chất sẽ thấm sâu hơn và thúc đẩy mạnh mẽ hơn quá trình tuần hoàn máu để các vết thâm quầng quanh mắt nhanh mờ dần.
+
+![](https://i.imgur.com/GvBj7TD.jpg)
+
+**Trị thâm quầng mắt với nước ép dưa leo và nước hoa hồng**
+Nước hoa hồng là một loại mỹ phẩm không thể thiếu đối với chị em. Nếu như bạn còn đang băn khoăn tác dụng trị thâm quầng mắt bằng dưa leo hãy thử ngay sự kết hợp giữa nguyên liệu tự nhiên và mỹ phẩm dưỡng da này. Dưa leo rửa sạch, bỏ đầu và gọt vỏ sau đó ép lấy nước ép nguyên chất. Trộn nước ép dưa leo cùng nước hoa hồng theo tỉ lệ 1 : 1. Rửa mặt sạch sẽ, dùng bông tẩy trang thấm hỗn hợp vắt nhẹ cho khô bớt để tránh nước bị chảy xuống trong khi đắp mặt nạ. Đắp trực tiếp miếng bông tẩy trang đã thấm hỗn hợp lên mắt. Trong lúc này bạn chỉ cần nằm thư giãn 15 phút đến 20 phút là được. Có thể rửa lại mặt hoặc cũng có thể để qua đêm đến sáng hôm sau nếu như bạn không cảm thấy khó chịu với nước ép dưa leo trên da trong lúc ngủ. Nếu không muốn sử dụng nước hoa hồng, bạn có thể thay thế bằng dầu dừa, nước cốt chanh, dầu quả hạnh… đều có tác dụng tương tự. ==> Gợi ý: [trị thâm quầng mắt triệt để](https://medium.com/@NgocDungBeauty/xoa-tham-quang-mat-hieu-qua-bang-laser-5df6a8b6e712)
+
+![](https://i.imgur.com/YRdYgRk.jpg)
+
+**Trị thâm quầng mắt bằng dưa leo nghiền và bột trà xanh**
+Công thức này cũng là mặt nạ dưỡng da rất tốt, thích hợp cho cả da mụn, da nhạy cảm nhé. Dưa leo chứa rất nhiều nước, nên xay dưa leo không cần đổ thêm nước nữa. Rửa sạch dưa leo, gọt vỏ bỏ đầu sau đó cho vào máy xay nhuyễn. Cứ 3 thìa dưa leo xay nhuyễn lại trộn thêm 1 thìa cà phê bột trà xanh thành hỗn hợp đồng nhất. Rửa mặt sạch sẽ, đắp hỗn hợp lên da mặt, đặc biệt tại vùng da bọng mắt. Trước khi đắp mặt nạ dưa leo, thay vì chỉ rửa mặt bằng sữa rửa mặt thông thường, nếu bạn có thể xông hơi cho da sẽ tốt hơn. Chỉ cần lấy 1 bát tô nước nóng khoảng 70 độ C đến 80 độ C hứng trực tiếp mặt vào luồng hơi nóng đang bốc lên sau khi đã rửa mặt. Sau đó mới đến bước đắp mặt nạ, đảm bảo chị em chẳng còn hoài nghi về biện pháp trị quầng thâm mắt bằng dưa leo nữa vì vô cùng hiệu quả luôn. Để mặt nạ trên da khoảng 20 phút rồi rửa lại với nước sạch và thực hiện các bước dưỡng da như bình thường.
+
+==> Xem thêm: [điều trị thâm quầng mắt công nghệ cao](https://www.youtube.com/watch?v=uDSSpFdADjk)
+
+Trị quầng thâm mắt bằng dưa leo sẽ hiệu quả nếu như bạn có sự kiên trì thực hiện đều đặn. Với mỗi công thức kể trên, thực hiện ít nhất 2 lần 1 tuần và trong 1 thời gian dài bạn sẽ không còn phải tự ti khi để mặt mộc ra ngoài nữa.
