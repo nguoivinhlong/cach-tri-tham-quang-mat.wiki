@@ -9,6 +9,9 @@ Thành Hà thân mến! Cảm ơn bạn đã tin tưởng và gửi câu hỏi �
 Phương án tốt nhất thay vì phải phẫu thuật trị thâm quầng mắt là gì?
 Phẫu thuật trị thâm quầng mắt là phương pháp cũ. Người ta dùng dao, rạch một đường ngắn nhỏ ở phần da dưới mắt rồi lấy đi lượng mỡ thừa khiến cho mắt sưng bọng và bị thâm. Tiếp theo, bác sĩ sẽ làm căng phần da này rồi khâu lại vết phẫu thuật bằng chỉ tự tiêu một cách khéo léo để không để lại vết sẹo, ảnh hưởng đến tính thẩm mỹ. Bạn nói phẫu thuật trị thâm quầng mắt có khá nhiều khuyết điểm cũng không sai. Thứ nhất, nó có thể khiến cho làn da của bạn để lại vết sẹo, thứ hai cách trị thâm này cũng không tối ưu và triệt để, nó giúp giảm sưng bọng mắt nhiều hơn là xóa thâm. Vậy phương án tốt nhất thay vì phải phẫu thuật trị thâm quầng mắt là gì? Đó chính là công nghệ Laser thế hệ mới nhất, một giải pháp hoàn hảo dành cho các bạn gái đang đau đầu với đôi mắt gấu trúc của mình.
 
+>>> Đăng ký trị thâm quầng mắt [tại đây](https://docs.google.com/forms/d/e/1FAIpQLScGoYGuwQtsJEhJdOioa2267I9ktNl1-IlF9n0cNxJRkOGN2A/viewform)
+
+
 ![](https://i.imgur.com/GMSpgqg.jpg)
 
 **Ưu điểm tuyệt vời của công nghệ Laser xóa thâm quầng mắt là gì?**
@@ -23,6 +26,8 @@ Sóng Laser tác động nhanh chóng và trực tiếp lên vùng da cần đi�
 - Thứ hai, công nghệ Laser an toàn, không lo lắng biến chứng xấu:
 
 Đây là ưu điểm đặc biệt của công nghệ Laser so với phẫu thuật trị thâm quầng mắt. Nó an toàn, đơn giản và cực kỳ hiệu quả. Bạn không cần lo lắng bất kỳ một biến chứng nào ảnh hưởng đến sức khỏe. Điều này đã được chứng nhận bởi tổ chức FDA Hoa Kỳ.
+
+>>> Đăng ký trị thâm quầng mắt [tại đây](https://docs.google.com/forms/d/e/1FAIpQLScGoYGuwQtsJEhJdOioa2267I9ktNl1-IlF9n0cNxJRkOGN2A/viewform)
 
 - Thứ ba, quá trình thực hiện diễn ra nhẹ nhàng, không cần thời gian nghỉ dưỡng:
 
